@@ -1,0 +1,7 @@
+app/
+release/
+tests/*.exe
+tests/*.png
+tests/*.txt
+obj/
+bin/
